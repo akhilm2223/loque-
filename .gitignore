@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fashion Dataset - Large files
+fashion-dataset/
+fashion-dataset-cleaned/
+fashion-dataset-cleaned-test/
+*.pt
+yolov8*.pt
+
+# Temporary files
+backend/temp/
+output/
+*.tmp
+*.log
+
+# Environment & API Keys
+.env
+.env.local
+backend/.env
+frontend/.env
+vertex-key.json
+backend/vertex-key.json
+*.json
+!package.json
+!package-lock.json
+!frontend/package.json
+!frontend/package-lock.json
+!tsconfig.json
+!eslint.config.js
+
+# Cache & Temp
+backend/cache/
+backend/temp/
