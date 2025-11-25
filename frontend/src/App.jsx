@@ -79,8 +79,12 @@ function App() {
     setMultiviewStatus({ status: 'generating', message: 'Generating 7 angle views...' })
 
     try {
-      // Get Gemini API key from environment or use placeholder
-      const geminiApiKey = import.meta.env.VITE_GEMINI_API_KEY || 'AIzaSyCm9L8K0Z0_eKx3QqVqZRnYvN5qGSJRpZ8'
+      // Get Gemini API key from environment
+      const geminiApiKey = import.meta.env.VITE_GEMINI_API_KEY
+      
+      if (!geminiApiKey) {
+        throw new Error('VITE_GEMINI_API_KEY is not configured. Please add it to frontend/.env')
+      }
       
       // Create description from detection results
       const description = `${detectionData.color || ''} ${detectionData.pattern || ''} ${detectionData.category || ''}`
